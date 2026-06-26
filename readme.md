@@ -43,7 +43,7 @@ Pastikan command dibawah sesuai script di file package.json
     "db:seed": "sequelize-cli db:seed:all",
     "db:reset": "sequelize-cli db:migrate:undo:all && sequelize-cli db:migrate && sequelize-cli db:seed:all",
     "db:status": "sequelize-cli db:migrate:status",
-    "db:pull:hr": "sequelize-auto -h localhost -d hr_db_batch35 -u postgres -x admin -p 5432 -e postgres -o ./src/shared/utils/models/hr -s hr --sg --cls"
+    "db:pull:hr": "sequelize-auto -h localhost -d hr_db -u postgres -x admin -p 5432 -e postgres -o ./src/shared/utils/models/hr -s hr --sg --cls"
   },
 ```
 

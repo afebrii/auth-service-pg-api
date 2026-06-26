@@ -2,7 +2,7 @@ require('dotenv').config();
 
 module.exports = {
   app: {
-    port:   parseInt(process.env.PORT) || 3001,
+    port:   parseInt(process.env.PORT) || 3000,
     env:    process.env.NODE_ENV || 'development',
     isDev:  process.env.NODE_ENV !== 'production',
     prefix: '/api',
@@ -11,7 +11,7 @@ module.exports = {
   db: {
     host:     process.env.DB_HOST     || 'localhost',
     port:     parseInt(process.env.DB_PORT) || 5432,
-    name:     process.env.DB_NAME     || 'hr_db_batch35',
+    name:     process.env.DB_NAME     || 'hr_db',
     user:     process.env.DB_USER     || 'postgres',
     password: process.env.DB_PASSWORD || 'admin',
     pool: {
